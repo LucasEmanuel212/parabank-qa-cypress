@@ -1,0 +1,22 @@
+{
+  "clienteFicticio": {
+    "firstName": "Carlos",
+    "lastName": "Almeida",
+    "street": "Rua das Acacias, 100",
+    "city": "Belo Horizonte",
+    "state": "MG",
+    "zipCode": "30000-000",
+    "phone": "31900000000",
+    "ssn": "000-00-0000",
+    "usernamePrefix": "carlos_qa_",
+    "password": "SenhaTeste@2026"
+  },
+  "operacoes": {
+    "valorTransferenciaValido": "150",
+    "tipoContaSavings": "SAVINGS"
+  },
+  "credenciaisInvalidas": {
+    "username": "usuario_inexistente_99999",
+    "password": "SenhaErrada@000"
+  }
+}
